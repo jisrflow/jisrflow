@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/jisrflow/jisrflow/main/assets/banner.svg?v=3" alt="JisrFlow — Broken automation? Back to flow." width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/jisrflow/jisrflow/main/assets/banner-master-2560x1440.png" alt="JisrFlow — Broken automation? Back to flow." width="100%"></p>
 
 # JisrFlow
 
