@@ -1,50 +1,53 @@
 <p align="center"><img src="https://raw.githubusercontent.com/jisrflow/jisrflow/main/assets/banner-master-2560x1440.png" alt="JisrFlow — Broken automation? Back to flow." width="100%"></p>
 
-# JisrFlow
+# JisrFlow — دعم JisrFlow
 
 **Broken automation? We bridge it back to flow.**
+**أتمتة معطّلة؟ نعيدها إلى التدفق.**
 
-Automation rescue and systems — JisrFlow diagnoses, repairs, and completes broken or half-built n8n / Make / Zapier / API workflows, then hands them back running.
+JisrFlow is an independent automation-rescue practice (trade name: JisrFlow Support / دعم JisrFlow; not represented as a registered company), working AI-assisted with personal responsibility for review, testing, and delivery, in Arabic and English. We diagnose and repair n8n / Make / Zapier / API workflows that fail silently or duplicate work.
 
-We work AI-assisted, with a named human responsible for review, testing, and delivery on every job.
+دعم JisrFlow ممارسة مستقلة لإنقاذ الأتمتة، تعمل بمساعدة الذكاء الاصطناعي وبمسؤولية شخصية عن المراجعة والاختبار والتسليم، بالعربية والإنجليزية. نشخّص ونصلح تدفقات n8n وMake وZapier وواجهات API التي تفشل بصمت أو تكرّر العمل.
+
+## One offer, one price — عرض واحد وسعر واحد
+
+| Service | Scope | Price |
+|---|---|---|
+| **Duplicate & Silent-Failure Check** | One workflow, three tests on test data with outputs disabled, one-page report with rerunnable evidence in two of your working days after inputs are complete | **49 USDT, one-time** |
+| **Repair of the checked workflow** | Fixed-price plan in the report; the 49 is credited in full | **249 USDT total cap, including the 49** (net after credit ≤ 200) |
+
+Payment sits in **Kleros escrow on Arbitrum** and reaches us only on your explicit written acceptance — silence is not acceptance. Before any funding you receive the full agreement and one hash-manifested package; if anything is missing or unconvincing, you pay nothing. One-time scoped work only — no retainer, no open-ended hourly billing: every engagement is scoped, priced, and finished once.
+
+الدفع في ضمان Kleros على Arbitrum ولا يصلنا إلا بقبولك الصريح كتابة؛ السكوت ليس قبولاً. قبل أي تمويل تتلقى الاتفاق الكامل وحزمة واحدة ببصمات ملفاتها؛ إن نقص بند أو لم تقتنع، لا تدفع شيئاً. لا اشتراك ولا التزام مستمر ولا فوترة مفتوحة: كل عمل محدد النطاق والسعر وينتهي مرة واحدة.
+
+**[Start here — the one purchase page / صفحة الشراء الواحدة](https://github.com/jisrflow/jisrflow-portfolio/blob/main/START-HERE.md)**
 
 ## What we fix
 
-- **Silent failures** — workflows that stop without telling anyone. We add failure alerts, retries, and dead-letter handling so nothing drops quietly.
-- **Duplicates** — double reminders, double CRM entries, double charges. We add idempotency keys and dedupe guards.
-- **Half-built systems** — a previous freelancer disappeared mid-build. We finish to a written acceptance checklist.
-- **Inherited automations** — no docs, no owner, nobody dares touch it. We inventory, document, harden, and monitor.
-
-## Services
-
-| Service | Scope | Starting at |
-|---|---|---|
-| **Audit** | Root-cause report + fixed-price repair plan | $49–79 |
-| **Fix** | One workflow, one fault: repaired, hardened, tested | $99–249 |
-| **Finish** | Complete a partial build to an acceptance checklist | $299–699 |
-| **Takeover** | Inventory, docs, hardening, monthly monitoring | $799+ |
-
-## Systems we work on
-
-n8n · Make · Zapier · REST APIs & webhooks · WhatsApp & messaging automations · CRM syncs · booking and reminder systems
+- **Silent failures** — workflows that stop without telling anyone.
+- **Duplicates** — double reminders, double CRM entries, double orders, including a duplicate arriving while the first delivery is still processing.
+- **Half-built or inherited automations** — finished or hardened to a written acceptance checklist, as one scoped engagement.
 
 ## Proof of work
 
-Before/after rescue demos with broken + fixed workflows, tested logic, and honest READMEs (synthetic data, no client data):
-
-**[jisrflow-portfolio](https://github.com/jisrflow/jisrflow-portfolio)** — WhatsApp booking reminders hardened against duplicates · CRM lead sync with retry + dead-letter · Arabic WhatsApp FAQ with human handoff.
+Runnable demos with synthetic data, no client data: **[jisrflow-portfolio](https://github.com/jisrflow/jisrflow-portfolio)** — including [Demo 04](https://github.com/jisrflow/jisrflow-portfolio/tree/main/04-duplicate-silent-failure-check), the public proof of the paid check: seven passing logic checks and a documented FAIL when the CRM-write step is forced to fail.
 
 ## How we work
 
 1. **Scope in writing** — fixed price, acceptance test, and timeline before any access.
-2. **Least-privilege access** — collaborator invites and revocable API keys only; never master passwords.
-3. **Backup before change** — your working system stays working.
-4. **Tested delivery** — failing executions reproduced, fix verified, runbook handed over.
-5. **Access revoked at handover** — keys rotated, invites removed.
+2. **Test data only for the check** — sandbox copy, outputs disabled, no production secrets.
+3. **Least-privilege access** for any repair — collaborator invites and revocable keys only; never master passwords.
+4. **Tested delivery** — evidence you can rerun with the same inputs; access revoked at handover.
 
-## Contact
+## Contact — تواصل
 
-- **Email:** [hust1331t@gmail.com](mailto:hust1331t@gmail.com) — tell us what broke, and we will reply with next steps.
+- **Start here / ابدأ من هنا:** [One purchase page — صفحة الشراء الواحدة](https://github.com/jisrflow/jisrflow-portfolio/blob/main/START-HERE.md)
+- **Proof / الإثبات:** [Demo 04 — Duplicate & Silent-Failure Check](https://github.com/jisrflow/jisrflow-portfolio/tree/main/04-duplicate-silent-failure-check)
+- **Portfolio:** [github.com/jisrflow/jisrflow-portfolio](https://github.com/jisrflow/jisrflow-portfolio)
+- **Email:** [hust1331t@gmail.com](mailto:hust1331t@gmail.com)
 - **Facebook:** [facebook.com/jisrflow](https://www.facebook.com/jisrflow/)
+- **YouTube:** [youtube.com/@jisrflow](https://www.youtube.com/@jisrflow)
 - **dev.to:** [dev.to/jisrflow](https://dev.to/jisrflow)
-- Or open an issue on the [portfolio repo](https://github.com/jisrflow/jisrflow-portfolio).
+- **Hashnode:** [hashnode.com/@jisrflow](https://hashnode.com/@jisrflow)
+- **n8n Community:** [community.n8n.io/u/jisrflow](https://community.n8n.io/u/jisrflow)
+- **Reddit:** [reddit.com/user/jisrflow](https://www.reddit.com/user/jisrflow)
