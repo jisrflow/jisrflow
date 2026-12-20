@@ -32,6 +32,12 @@ Payment sits in **Kleros escrow on Arbitrum** and reaches us only on your explic
 
 Runnable demos with synthetic data, no client data: **[jisrflow-portfolio](https://github.com/jisrflow/jisrflow-portfolio)** — including [Demo 04](https://github.com/jisrflow/jisrflow-portfolio/tree/main/04-duplicate-silent-failure-check), the public proof of the paid check: seven passing logic checks and a documented FAIL when the CRM-write step is forced to fail.
 
+## Try it yourself — جرّب بنفسك
+
+**[Break the Flow — اكسر التدفق](https://jisrflow.github.io/jisrflow-portfolio/break-the-flow/)**: an interactive simulation in your browser. Inject a duplicate delivery and a silent failure into a WhatsApp, CRM, or stock flow — first without a guard, then with one — and see the difference. No signup, no data upload, no secrets.
+
+محاكاة تفاعلية في متصفحك: احقن تكراراً وفشلاً صامتاً في تدفق واتساب أو CRM أو مخزون، بلا حارس ثم بالحارس، ولاحظ الفرق. بلا تسجيل ولا رفع بيانات ولا أسرار.
+
 ## How we work
 
 1. **Scope in writing** — fixed price, acceptance test, and timeline before any access.
